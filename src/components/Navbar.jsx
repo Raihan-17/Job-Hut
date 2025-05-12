@@ -7,20 +7,20 @@ const Navbar = () => {
 
     const links = [
         { to: '/', text: 'Home' },
-        { to: '/hiworks', text: 'How it works' },
+        // { to: '/hiworks', text: 'How it works' },
         { to: '/companies', text: 'Companies' },
         { to: '/cv', text: 'Build CV' },
-        { to: '/savedjobs', text: 'Saved Jobs' }
+        // { to: '/savedjobs', text: 'Saved Jobs'     }
       ];
     
     
         return (
             <div className=''>
     
-                <div className="navbar w-11/12 mx-auto  my-3">
+                <div className="navbar w-11/12 mx-auto  my-3 flex justify-between">
       <div className="navbar-start flex gap-2">
        <div > <img className='w-10 rounded-xl' src={logo} alt="" /> </div>
-       <div className='text-xl font-extrabold'>
+       <div className='text-xl font-extrabold hidden lg:block'>
           JOB <span className='text-cyan-700'> HUT</span>
         </div>
       </div>
