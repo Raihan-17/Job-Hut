@@ -1,0 +1,364 @@
+[
+    {
+      "id": "1",
+      "name": "TechNova",
+      "logo": "https://example.com/logos/technova.png",
+      "location": "San Francisco, CA",
+      "website": "https://technova.com",
+      "industry": "Software Development",
+      "jobs": [
+        {
+          "id": "job-001",
+          "title": "Frontend Developer",
+          "bannerImage": "https://example.com/images/frontend.png",
+          "location": "Remote",
+          "salary": "$70,000 - $90,000",
+          "jobType": "Full-time",
+          "description": "Build responsive web applications using React.",
+          "requirements": [
+            "Proficient in HTML, CSS, and JavaScript",
+            "Experience with React",
+            "Familiarity with REST APIs",
+            "Good understanding of responsive design",
+            "Excellent problem-solving skills"
+          ]
+        },
+        {
+          "id": "job-002",
+          "title": "UI/UX Designer",
+          "bannerImage": "https://example.com/images/uiux.png",
+          "location": "San Francisco, CA",
+          "salary": "$65,000 - $85,000",
+          "jobType": "Full-time",
+          "description": "Design user interfaces and experiences for mobile and web.",
+          "requirements": [
+            "Experience with Figma or Sketch",
+            "Strong design portfolio",
+            "Understanding of design principles",
+            "Team collaboration",
+            "Attention to detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "HealthBridge",
+      "logo": "https://example.com/logos/healthbridge.png",
+      "location": "Boston, MA",
+      "website": "https://healthbridge.io",
+      "industry": "Healthcare Technology",
+      "jobs": [
+        {
+          "id": "job-003",
+          "title": "Backend Engineer",
+          "bannerImage": "https://example.com/images/backend.png",
+          "location": "Remote",
+          "salary": "$80,000 - $100,000",
+          "jobType": "Full-time",
+          "description": "Develop backend APIs using Node.js and MongoDB.",
+          "requirements": [
+            "Experience with Node.js and Express",
+            "Knowledge of MongoDB",
+            "Experience with authentication",
+            "Understanding of RESTful services",
+            "Problem-solving ability"
+          ]
+        },
+        {
+            "id": "job-014",
+            "title": "UI/UX Designer",
+            "bannerImage": "https://example.com/images/uiux.png",
+            "location": "San Francisco, CA",
+            "salary": "$65,000 - $85,000",
+            "jobType": "Full-time",
+            "description": "Design user interfaces and experiences for mobile and web.",
+            "requirements": [
+              "Experience with Figma or Sketch",
+              "Strong design portfolio",
+              "Understanding of design principles",
+              "Team collaboration",
+              "Attention to detail"
+            ]
+          }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "EduCore",
+      "logo": "https://example.com/logos/educore.png",
+      "location": "Austin, TX",
+      "website": "https://educore.com",
+      "industry": "EdTech",
+      "jobs": [
+        {
+          "id": "job-004",
+          "title": "Learning Content Creator",
+          "bannerImage": "https://example.com/images/content.png",
+          "location": "Austin, TX",
+          "salary": "$50,000 - $70,000",
+          "jobType": "Part-time",
+          "description": "Create interactive learning modules for students.",
+          "requirements": [
+            "Experience in instructional design",
+            "Strong writing skills",
+            "Familiarity with LMS systems",
+            "Education background preferred",
+            "Basic video editing skills"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "GreenByte",
+      "logo": "https://example.com/logos/greenbyte.png",
+      "location": "Seattle, WA",
+      "website": "https://greenbyte.org",
+      "industry": "Sustainable Tech",
+      "jobs": [
+        {
+          "id": "job-005",
+          "title": "Data Scientist",
+          "bannerImage": "https://example.com/images/data-scientist.png",
+          "location": "Seattle, WA",
+          "salary": "$95,000 - $120,000",
+          "jobType": "Full-time",
+          "description": "Analyze environmental impact data for product insights.",
+          "requirements": [
+            "Python, R, SQL proficiency",
+            "Strong statistical background",
+            "Experience with large datasets",
+            "Good visualization skills",
+            "Understanding of sustainability metrics"
+          ]
+        }
+
+      ]
+    },
+    {
+      "id": "5",
+      "name": "MarketSphere",
+      "logo": "https://example.com/logos/marketsphere.png",
+      "location": "Chicago, IL",
+      "website": "https://marketsphere.io",
+      "industry": "Marketing Automation",
+      "jobs": [
+        {
+          "id": "job-006",
+          "title": "Marketing Manager",
+          "bannerImage": "https://example.com/images/marketing.png",
+          "location": "Hybrid (Chicago)",
+          "salary": "$70,000 - $95,000",
+          "jobType": "Full-time",
+          "description": "Lead digital campaigns and marketing strategies.",
+          "requirements": [
+            "Experience in digital marketing",
+            "SEO/SEM knowledge",
+            "Good leadership skills",
+            "Familiarity with HubSpot/Marketo",
+            "Analytical mindset"
+          ]
+        },
+        {
+            "id": "job-015",
+            "title": "UI/UX Designer",
+            "bannerImage": "https://example.com/images/uiux.png",
+            "location": "San Francisco, CA",
+            "salary": "$65,000 - $85,000",
+            "jobType": "Full-time",
+            "description": "Design user interfaces and experiences for mobile and web.",
+            "requirements": [
+              "Experience with Figma or Sketch",
+              "Strong design portfolio",
+              "Understanding of design principles",
+              "Team collaboration",
+              "Attention to detail"
+            ]
+          }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Finova",
+      "logo": "https://example.com/logos/finova.png",
+      "location": "New York, NY",
+      "website": "https://finova.com",
+      "industry": "FinTech",
+      "jobs": [
+        {
+          "id": "job-007",
+          "title": "React Native Developer",
+          "bannerImage": "https://example.com/images/react-native.png",
+          "location": "Remote",
+          "salary": "$90,000 - $110,000",
+          "jobType": "Full-time",
+          "description": "Build cross-platform mobile banking apps.",
+          "requirements": [
+            "Experience with React Native",
+            "Redux knowledge",
+            "Good API integration skills",
+            "Understanding of mobile UIs",
+            "Experience with secure apps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "CloudNest",
+      "logo": "https://example.com/logos/cloudnest.png",
+      "location": "Denver, CO",
+      "website": "https://cloudnest.com",
+      "industry": "Cloud Computing",
+      "jobs": [
+        {
+          "id": "job-008",
+          "title": "DevOps Engineer",
+          "bannerImage": "https://example.com/images/devops.png",
+          "location": "Denver, CO",
+          "salary": "$100,000 - $130,000",
+          "jobType": "Full-time",
+          "description": "Manage CI/CD pipelines and cloud infrastructure.",
+          "requirements": [
+            "AWS/GCP/Azure experience",
+            "Kubernetes & Docker",
+            "Infrastructure as Code (Terraform)",
+            "CI/CD with Jenkins or GitHub Actions",
+            "Monitoring & alerting tools"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "SecureNet",
+      "logo": "https://example.com/logos/securenet.png",
+      "location": "Atlanta, GA",
+      "website": "https://securenet.io",
+      "industry": "Cybersecurity",
+      "jobs": [
+        {
+          "id": "job-009",
+          "title": "Security Analyst",
+          "bannerImage": "https://example.com/images/security.png",
+          "location": "Remote",
+          "salary": "$80,000 - $105,000",
+          "jobType": "Full-time",
+          "description": "Monitor systems for security threats and vulnerabilities.",
+          "requirements": [
+            "SIEM tools (e.g., Splunk)",
+            "Threat detection",
+            "Incident response experience",
+            "Cybersecurity certifications",
+            "Analytical thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "AutoDrive",
+      "logo": "https://example.com/logos/autodrive.png",
+      "location": "Detroit, MI",
+      "website": "https://autodrive.ai",
+      "industry": "Autonomous Vehicles",
+      "jobs": [
+        {
+          "id": "job-010",
+          "title": "ML Engineer",
+          "bannerImage": "https://example.com/images/ml.png",
+          "location": "Detroit, MI",
+          "salary": "$110,000 - $140,000",
+          "jobType": "Full-time",
+          "description": "Develop machine learning models for vehicle control.",
+          "requirements": [
+            "Python, TensorFlow or PyTorch",
+            "Data preprocessing skills",
+            "Experience with image processing",
+            "Mathematics & algorithms knowledge",
+            "Bachelor’s in Computer Science or related"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "BuildCraft",
+      "logo": "https://example.com/logos/buildcraft.png",
+      "location": "Dallas, TX",
+      "website": "https://buildcraft.io",
+      "industry": "Construction Technology",
+      "jobs": [
+        {
+          "id": "job-011",
+          "title": "Project Manager",
+          "bannerImage": "https://example.com/images/project.png",
+          "location": "Dallas, TX",
+          "salary": "$85,000 - $105,000",
+          "jobType": "Full-time",
+          "description": "Lead construction software implementation projects.",
+          "requirements": [
+            "Strong leadership",
+            "Agile/Scrum knowledge",
+            "Construction industry experience",
+            "Good communication",
+            "PM certification preferred"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Shopster",
+      "logo": "https://example.com/logos/shopster.png",
+      "location": "Los Angeles, CA",
+      "website": "https://shopster.com",
+      "industry": "E-commerce",
+      "jobs": [
+        {
+          "id": "job-012",
+          "title": "Full Stack Developer",
+          "bannerImage": "https://example.com/images/fullstack.png",
+          "location": "Remote",
+          "salary": "$95,000 - $125,000",
+          "jobType": "Full-time",
+          "description": "Build scalable e-commerce platform with MERN stack.",
+          "requirements": [
+            "MongoDB, Express, React, Node.js",
+            "Frontend & backend experience",
+            "Version control (Git)",
+            "Performance optimization",
+            "Understanding of payment gateways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "EcoWise",
+      "logo": "https://example.com/logos/ecowise.png",
+      "location": "Portland, OR",
+      "website": "https://ecowise.org",
+      "industry": "Environmental Services",
+      "jobs": [
+        {
+          "id": "job-013",
+          "title": "Sustainability Consultant",
+          "bannerImage": "https://example.com/images/sustainability.png",
+          "location": "Hybrid (Portland)",
+          "salary": "$60,000 - $80,000",
+          "jobType": "Part-time",
+          "description": "Advise clients on eco-friendly practices and policies.",
+          "requirements": [
+            "Knowledge of sustainability standards",
+            "Strong presentation skills",
+            "Environmental science degree",
+            "Client communication",
+            "Data-driven insights"
+          ]
+        }
+      ]
+    }
+  ]
+  
