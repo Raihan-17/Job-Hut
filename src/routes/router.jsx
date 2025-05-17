@@ -3,6 +3,7 @@ import { createBrowserRouter } from 'react-router';
 import HomeLayout from '../layouts/HomeLayout';
 import ErrorPage from '../components/ErrorPage';
 import Home from '../components/Home';
+import CompanyDetail from '../components/CompanyDetail';
 
 const router = createBrowserRouter([
   {
@@ -11,8 +12,12 @@ const router = createBrowserRouter([
      errorElement: <ErrorPage />,
     children: [
       {
-        path:"",
+        path:"/",
         element:<Home/>
+      },
+      {
+        path: "/:id",
+        element: <CompanyDetail></CompanyDetail>
       }
     ]
   },

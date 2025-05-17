@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 
 const Companies = () => {
@@ -17,13 +18,12 @@ const Companies = () => {
     <section className="py-12 px-4 bg-blue-50">
       <h2 className="text-3xl font-bold mb-8 text-cyan-800 text-center">Top Companies</h2>
 
-
       <div
         ref={containerRef}
-        className="w-full cursor-pointer  overflow-x-scroll flex space-x-6 px-4 pb-4 snap-x snap-mandatory"
+        className="w-full cursor-pointer overflow-x-scroll flex space-x-6 px-4 pb-4 snap-x snap-mandatory"
       >
-        {companies.map((company, index) => (
-          <ScrollCard key={company.id} company={company} index={index} />
+        {companies.map((company) => (
+          <ScrollCard key={company.id} company={company} />
         ))}
       </div>
     </section>
@@ -32,6 +32,7 @@ const Companies = () => {
 
 const ScrollCard = ({ company }) => {
   const cardRef = useRef(null);
+  const navigate = useNavigate();
   const { scrollYProgress } = useScroll({ target: cardRef });
   const x = useTransform(scrollYProgress, [0, 1], ['100px', '0px']);
   const opacity = useTransform(scrollYProgress, [0, 0.3], [0, 1]);
@@ -39,6 +40,7 @@ const ScrollCard = ({ company }) => {
   return (
     <motion.div
       ref={cardRef}
+      onClick={() => navigate(`/${company.id}`)}
       className="min-w-[280px] sm:min-w-[300px] h-[200px] bg-gradient-to-br from-cyan-700 to-cyan-950 text-white rounded-xl p-4 shadow-xl snap-center flex flex-col justify-center hover:shadow-2xl transition-all duration-300"
       style={{ x, opacity }}
     >
@@ -50,5 +52,3 @@ const ScrollCard = ({ company }) => {
 };
 
 export default Companies;
-
-
