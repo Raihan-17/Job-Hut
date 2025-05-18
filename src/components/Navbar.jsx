@@ -1,6 +1,6 @@
 import React from 'react';
 import logo from '/jobHut.png';
-import {NavLink, Link } from 'react-router';
+import {NavLink, Link, Links } from 'react-router';
 import { FaUserCheck } from "react-icons/fa6";
 
 const Navbar = () => {
@@ -8,8 +8,8 @@ const Navbar = () => {
     const links = [
         { to: '/', text: 'Home' },
         // { to: '/hiworks', text: 'How it works' },
-        { to: '/companies', text: 'Companies' },
-        { to: '/cv', text: 'Build CV' },
+        // { to: '/companies', text: 'Companies' },
+        { to: '/build-cv', text: 'Build Your CV' },
         // { to: '/savedjobs', text: 'Saved Jobs'     }
       ];
     
@@ -42,7 +42,8 @@ const Navbar = () => {
       
       <div className="navbar-end flex gap-3 ml-7">
       <FaUserCheck size={40} />
-        <button className='btn bg-cyan-700 text-white'>Login</button>
+      
+        <Link to="/auth/login" className='btn bg-cyan-700 text-white'>Login</Link>
       </div>
        
       </div>
