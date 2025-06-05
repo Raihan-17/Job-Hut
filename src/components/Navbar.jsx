@@ -1,9 +1,23 @@
-import React from 'react';
+import React, { use } from 'react';
 import logo from '/jobHut.png';
 import {NavLink, Link, Links } from 'react-router';
 import { FaUserCheck } from "react-icons/fa6";
+import { AuthContext } from '../provider/AuthProvider';
 
 const Navbar = () => {
+
+  const {user , logout}= use(AuthContext);
+
+    const handleLogOut = () => {
+    // console.log("user trying to LogOut");
+    logOut()
+      .then(() => {
+        alert("You Logged Out successfully");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
 
     const links = [
         { to: '/', text: 'Home' },
@@ -41,9 +55,24 @@ const Navbar = () => {
       ))}
       
       <div className="navbar-end flex gap-3 ml-7">
-      <FaUserCheck size={40} />
-      
-        <Link to="/auth/login" className='btn bg-cyan-700 text-white'>Login</Link>
+     
+      <div>{user &&  <FaUserCheck size={40} />}</div>
+{/* 
+     {user ? 
+     ()
+     :
+     (<Link to="/auth/login" className='btn bg-cyan-700 text-white'>Login</Link>)}
+         */}
+         {user ? (
+          <button onClick={handleLogOut} className="btn bg-cyan-700 text-white">
+            LogOut
+          </button>
+        ) : (
+          <Link to="/auth/login" className="btn bg-cyan-700 text-white ">
+            Login
+          </Link>
+        )}
+
       </div>
       
        
@@ -56,3 +85,8 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
+
+// npm install -g yarn
+// yarn install
+// yarn dev

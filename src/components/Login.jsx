@@ -1,25 +1,79 @@
-import React from 'react';
-import { Link } from 'react-router';
+
+import React, { use, useState } from "react";
+import { Link, useLocation, useNavigate } from "react-router";
+import { AuthContext } from "../provider/AuthProvider";
 
 const Login = () => {
-    return (
-        <div className='flex items-center justify-center my-20'>
-            <div className="card bg-slate-100 w-full max-w-sm shrink-0 shadow-3xl pt-5">
-                <h1 className='text-center text-2xl font-bold text-cyan-800'>Login Your Account </h1>
-      <div className="card-body">
-        <fieldset className="fieldset">
-          <label className="label">Email</label>
-          <input type="email" className="input" placeholder="Email" />
-          <label className="label">Password</label>
-          <input type="password" className="input" placeholder="Password" />
-          <div><a className="link link-hover">Forgot password?</a></div>
-          <button className="btn btn-neutral mt-4 ">Login</button>
-          <p className='m-4 font-semibold text-center'>Don't Have an Account? <Link  to="/auth/register" className=' text-blue-700 link link-hover'>Register</Link> </p>
-        </fieldset>
+  const [error, setError] = useState("");
+  const { signIn } = use(AuthContext);
+  const location = useLocation();
+  const navigate = useNavigate();
+  console.log(location);
+  const handleLogin = (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const email = form.email.value;
+    const password = form.password.value;
+    // console.log({ email, password });
+    signIn(email, password)
+      .then((result) => {
+        const user = result.user;
+        console.log(user);
+        navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        // const errorMessage = error.message;
+        // alert(errorCode, errorMessage);
+        setError(errorCode);
+      });
+  };
+  return (
+    <div className="flex justify-center min-h-screen items-center">
+      <div className="card bg-slate-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
+        <h2 className="font-semibold text-2xl text-center text-cyan-800">
+          Login your account
+        </h2>
+        <form onSubmit={handleLogin} className="card-body">
+          <fieldset className="fieldset">
+            
+            <label className="label">Email</label>
+            <input
+              name="email"
+              type="email"
+              className="input"
+              placeholder="Email"
+              required
+            />
+    
+            <label className="label">Password</label>
+            <input
+              name="password"
+              type="password"
+              className="input"
+              placeholder="Password"
+              required
+            />
+            <div>
+              <a className="link link-hover">Forgot password?</a>
+            </div>
+
+            {error && <p className="text-red-400 text-xs">{error}</p>}
+
+            <button type="submit" className="btn btn-neutral mt-4">
+              Login
+            </button>
+            <p className="font-semibold text-center pt-5">
+              Dont’t Have An Account ?{" "}
+              <Link className="text-secondary" to="/auth/register">
+                Register
+              </Link>
+            </p>
+          </fieldset>
+        </form>
       </div>
     </div>
-        </div>
-    );
+  );
 };
 
 export default Login;
