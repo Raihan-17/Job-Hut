@@ -1,4 +1,5 @@
 import React from 'react';
+import { Links } from 'react-router';
 
 const HowItWorks = () => {
     return (
@@ -19,6 +20,7 @@ const HowItWorks = () => {
             <p>Send your resume directly to employers.</p>
           </div>
         </div>
+        
       </section>
         </div>
     );

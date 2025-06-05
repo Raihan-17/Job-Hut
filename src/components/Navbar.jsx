@@ -45,6 +45,7 @@ const Navbar = () => {
       
         <Link to="/auth/login" className='btn bg-cyan-700 text-white'>Login</Link>
       </div>
+      
        
       </div>
     
