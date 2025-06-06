@@ -53,17 +53,33 @@ const Navbar = () => {
       
       <div className="navbar-end flex gap-3 ml-7">
      
-      {/* <div>{user &&  <FaUserCheck size={40} />}</div> */}
-{/* <div>{user &&  user.photoURL}</div> */}
+      <Link to="/auth/profile" className="btn">
+  {user && user.photoURL ? (
+    <img
+      className="w-15  rounded-full"
+      src={user.photoURL}
+      alt="User"
+    />
+  ) : (
+    <div className="text-xl text-cyan-800 ">
+      User Info
+    </div>
+  )}
+</Link>
 
 
-<Link to="/auth/login" className="btn  ">
+{/* <Link to="/auth/profile" className="btn  ">
             <img
           className="w-12 rounded-full"
-          src={`${user &&  user.photoURL}`}
+          src={`${user ?  user.photoURL : (
+             <p >
+    User Info
+  </p>
+          )}`}
           alt=""
-        />
-          </Link>
+        /> 
+        
+          </Link> */}
 
 
          {user ? (

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import JobModal from '../components/JobModal'; 
+import { Helmet } from 'react-helmet-async';
 
 const CompanyDetail = () => {
   const { id } = useParams();
@@ -20,6 +21,9 @@ const CompanyDetail = () => {
 
   return (
     <div className="p-6 max-w-5xl mx-auto">
+      <Helmet>
+        <title> JobHut-{company.name} </title>
+      </Helmet>
       <h1 className="text-3xl font-bold text-cyan-800 mb-4">{company.name}</h1>
       <p className="text-gray-600 mb-2">{company.industry} | {company.location}</p>
       <a href={company.website} target="_blank" rel="noopener noreferrer" className="text-blue-500 underline">

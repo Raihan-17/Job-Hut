@@ -1,5 +1,6 @@
 // components/BuildCV.jsx
 import React, { useRef, useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { useReactToPrint } from 'react-to-print';
 
 const BuildCV = () => {
@@ -27,6 +28,9 @@ const BuildCV = () => {
 
   return (
     <div className="min-h-screen bg-blue-50 py-10 px-6">
+      <Helmet>
+        <title>Build Your CV</title>
+      </Helmet>
       <h1 className="text-4xl font-bold text-center text-cyan-800 mb-6">Build Your CV</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10">

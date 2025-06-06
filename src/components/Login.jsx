@@ -1,18 +1,24 @@
 
-import React, { use, useState } from "react";
+import React, { use, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
+import {getAuth, sendPasswordResetEmail } from "firebase/auth";
+import { Helmet } from "react-helmet-async";
 
 const Login = () => {
   const [error, setError] = useState("");
   const { signIn } = use(AuthContext);
+  const [errorMessage, setErrorMessage] = useState("");
 
   const [passwordError, setPasswordError] = useState("");
+  const emailRef =useRef();
   
 
   const location = useLocation();
   const navigate = useNavigate();
-  console.log(location);
+  // console.log(location);
+
+
   const handleLogin = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -50,9 +56,28 @@ const Login = () => {
    
         setError(errorCode);
       });
+
+    }   
+
+      const handleForgetPassword= () => {
+        const email = emailRef.current.value;
+
+        setErrorMessage('');
+        const auth = getAuth();
+        sendPasswordResetEmail(auth, email)
+          .then(() => {
+            alert("Password reset email sent. Please check your inbox.");
+          })
+          .catch((error) => {
+            setErrorMessage(error.message);
+      })
   };
+
   return (
     <div className="flex justify-center min-h-screen items-center">
+      <Helmet>
+        <title>Login</title>
+      </Helmet>
       <div className="card bg-slate-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
         <h2 className="font-semibold text-2xl text-center text-cyan-800">
           Login your account
@@ -63,6 +88,7 @@ const Login = () => {
             <label className="label">Email</label>
             <input
               name="email"
+              ref={emailRef}
               type="email"
               className="input"
               placeholder="Email"
@@ -79,7 +105,7 @@ const Login = () => {
             />
              {passwordError && <p className="text-xs text-error">{passwordError}</p>}
 
-            <div>
+            <div onClick={handleForgetPassword}>
               <a className="link link-hover">Forgot password?</a>
             </div>
 

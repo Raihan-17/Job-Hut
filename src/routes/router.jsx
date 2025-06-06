@@ -9,6 +9,8 @@ import AuthLayout from '../layouts/AuthLayout';
 import Login from '../components/Login';
 import Register from '../components/Register';
 import PrivateRoute from '../provider/PrivateRoute';
+import Profile from '../components/Profile';
+import Update from '../components/Update';
 
 const router = createBrowserRouter([
   {
@@ -48,8 +50,21 @@ const router = createBrowserRouter([
       {
         path: "/auth/register",
         element:<Register></Register> 
+      },
+       {
+        path: "/auth/profile",
+         element: (
+          <PrivateRoute>
+             <Profile></Profile> 
+          </PrivateRoute>
+        )
+        
       }
-    
+    ,
+       {
+        path: "/auth/update",
+        element:<Update></Update>
+      }
     ]
   },
   {
