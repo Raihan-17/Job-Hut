@@ -6,10 +6,10 @@ import { AuthContext } from '../provider/AuthProvider';
 
 const Navbar = () => {
 
-  const {user , logout}= use(AuthContext);
+  const {user , logOut}= use(AuthContext);
 
     const handleLogOut = () => {
-    // console.log("user trying to LogOut");
+    //  console.log("user trying to LogOut");
     logOut()
       .then(() => {
         alert("You Logged Out successfully");
@@ -21,10 +21,7 @@ const Navbar = () => {
 
     const links = [
         { to: '/', text: 'Home' },
-        // { to: '/hiworks', text: 'How it works' },
-        // { to: '/companies', text: 'Companies' },
         { to: '/build-cv', text: 'Build Your CV' },
-        // { to: '/savedjobs', text: 'Saved Jobs'     }
       ];
     
     
@@ -56,13 +53,19 @@ const Navbar = () => {
       
       <div className="navbar-end flex gap-3 ml-7">
      
-      <div>{user &&  <FaUserCheck size={40} />}</div>
-{/* 
-     {user ? 
-     ()
-     :
-     (<Link to="/auth/login" className='btn bg-cyan-700 text-white'>Login</Link>)}
-         */}
+      {/* <div>{user &&  <FaUserCheck size={40} />}</div> */}
+{/* <div>{user &&  user.photoURL}</div> */}
+
+
+<Link to="/auth/login" className="btn  ">
+            <img
+          className="w-12 rounded-full"
+          src={`${user &&  user.photoURL}`}
+          alt=""
+        />
+          </Link>
+
+
          {user ? (
           <button onClick={handleLogOut} className="btn bg-cyan-700 text-white">
             LogOut

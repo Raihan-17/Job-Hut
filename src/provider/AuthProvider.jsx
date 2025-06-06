@@ -1,6 +1,4 @@
 
-
-
 import React, { createContext, useEffect, useState } from "react";
 import app from "../firebase/firebase.config";
 export const AuthContext = createContext();
@@ -29,14 +27,15 @@ const AuthProvider = ({ children }) => {
     setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
+ 
+  const logOut = () => {
+    return signOut(auth);
+  };
 
   const updateUser = (updatedData) => {
     return updateProfile(auth.currentUser, updatedData);
   };
 
-  const logOut = () => {
-    return signOut(auth);
-  };
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {

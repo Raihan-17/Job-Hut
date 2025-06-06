@@ -6,6 +6,10 @@ import { AuthContext } from "../provider/AuthProvider";
 const Login = () => {
   const [error, setError] = useState("");
   const { signIn } = use(AuthContext);
+
+  const [passwordError, setPasswordError] = useState("");
+  
+
   const location = useLocation();
   const navigate = useNavigate();
   console.log(location);
@@ -14,6 +18,26 @@ const Login = () => {
     const form = e.target;
     const email = form.email.value;
     const password = form.password.value;
+
+    const uppercaseRegex = /[A-Z]/;
+    const lowercaseRegex = /[a-z]/;
+
+    if (password.length < 6) {
+      setPasswordError("Password must be at least 6 characters long.");
+      return;
+    }
+    if (!uppercaseRegex.test(password)) {
+      setPasswordError("Password must include at least one uppercase letter.");
+      return;
+    }
+    if (!lowercaseRegex.test(password)) {
+      setPasswordError("Password must include at least one lowercase letter.");
+      return;
+    }
+    else {
+       setPasswordError("");
+    }
+   
     // console.log({ email, password });
     signIn(email, password)
       .then((result) => {
@@ -23,8 +47,7 @@ const Login = () => {
       })
       .catch((error) => {
         const errorCode = error.code;
-        // const errorMessage = error.message;
-        // alert(errorCode, errorMessage);
+   
         setError(errorCode);
       });
   };
@@ -54,6 +77,8 @@ const Login = () => {
               placeholder="Password"
               required
             />
+             {passwordError && <p className="text-xs text-error">{passwordError}</p>}
+
             <div>
               <a className="link link-hover">Forgot password?</a>
             </div>

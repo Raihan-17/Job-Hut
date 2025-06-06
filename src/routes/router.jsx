@@ -8,6 +8,7 @@ import BuildCV from '../components/BuildCV';
 import AuthLayout from '../layouts/AuthLayout';
 import Login from '../components/Login';
 import Register from '../components/Register';
+import PrivateRoute from '../provider/PrivateRoute';
 
 const router = createBrowserRouter([
   {
@@ -21,10 +22,19 @@ const router = createBrowserRouter([
       },
       {
         path: "/:id",
-        element: <CompanyDetail></CompanyDetail>
+        element: (
+          <PrivateRoute>
+            <CompanyDetail></CompanyDetail>
+          </PrivateRoute>
+        )
       },
       { path: "/build-cv", 
-        element: <BuildCV></BuildCV> }
+        element: (
+          <PrivateRoute>
+             <BuildCV></BuildCV> 
+          </PrivateRoute>
+        )
+      }
     ]
   },
   {

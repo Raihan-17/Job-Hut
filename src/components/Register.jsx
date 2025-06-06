@@ -1,44 +1,4 @@
-// import React from 'react';
-// import { Link } from 'react-router';
 
-// const Register = () => {
-
-// const handleRegister=(e)=>{
-//      e.preventDefault();
-// }
-
-//     return (
-//         <div>
-//              <div className='flex items-center justify-center my-20'>
-//             <div className="card bg-slate-100 w-full max-w-sm shrink-0 shadow-3xl pt-5">
-//                 <h1 className='text-center text-2xl font-bold text-cyan-800'>Register Your Account </h1>
-//       <form onSubmit={handleRegister} className="card-body">
-//         <fieldset className="fieldset">
-
-//           <label className="label">Your Name</label>
-//           <input type="Name" className="input" placeholder="Name" />
-
-//           <label className="label">Photo URL</label>
-//           <input type="email" className="input" placeholder="Photo URL" />
-
-//           <label className="label">Email</label>
-//           <input type="email" className="input" placeholder="Email" />
-
-//           <label className="label">Password</label>
-//           <input type="password" className="input" placeholder="Password" />
-//           {/* <div><a className="link link-hover">Forgot password?</a></div> */}
-
-//           <button type="submit" className="btn btn-neutral mt-4 ">Register</button>
-//           <p className='m-4 font-semibold text-center'>Already Have an Account? <Link  to="/auth/login" className=' text-blue-700 link link-hover'>Login</Link> </p>
-//         </fieldset>
-//       </form>
-//     </div>
-//         </div>
-//         </div>
-//     );
-// };
-
-// export default Register;
 
 import React, { use, useState } from "react";
 import { Link, useNavigate } from "react-router";
@@ -46,7 +6,9 @@ import { AuthContext } from "../provider/AuthProvider";
 
 const Register = () => {
   const { createUser, setUser, updateUser } = use(AuthContext);
+
   const [nameError, setNameError] = useState("");
+  const [passwordError, setPasswordError] = useState("");
 
   const navigate = useNavigate();
 
@@ -58,14 +20,35 @@ const Register = () => {
     if (name.length < 5) {
       setNameError("Name should be more then 5 character");
       return;
-    } else {
+    }
+    else {
       setNameError("");
     }
     const photo = form.photo.value;
     const email = form.email.value;
     const password = form.password.value;
 
-    console.log({ name, photo, email, password });
+    const uppercaseRegex = /[A-Z]/;
+    const lowercaseRegex = /[a-z]/;
+
+    if (password.length < 6) {
+      setPasswordError("Password must be at least 6 characters long.");
+      return;
+    }
+    if (!uppercaseRegex.test(password)) {
+      setPasswordError("Password must include at least one uppercase letter.");
+      return;
+    }
+    if (!lowercaseRegex.test(password)) {
+      setPasswordError("Password must include at least one lowercase letter.");
+      return;
+    }
+    else {
+       setPasswordError("");
+    }
+   
+
+    // console.log({ name, photo, email, password });
     
     createUser(email, password)
       .then((result) => {
@@ -133,6 +116,7 @@ const Register = () => {
               placeholder="Password"
               required
             />
+             {passwordError && <p className="text-xs text-error">{passwordError}</p>}
 
             <button type="submit" className="btn btn-neutral mt-4">
               Register
