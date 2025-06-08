@@ -39,7 +39,7 @@ Vite — Fast development build tool
 
 ## User Information 
 
-Inorder to see the user information button 
+Inorder to see the user information button click on the user photo on the right of the logout button .
 
 
 

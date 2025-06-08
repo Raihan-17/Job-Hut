@@ -1,118 +1,123 @@
 [
-    {
-      "id": "1",
-      "name": "TechNova",
-      "logo": "https://example.com/logos/technova.png",
-      "location": "San Francisco, CA",
-      "website": "https://technova.com",
-      "industry": "Software Development",
-      "jobs": [
-        {
-          "id": "job-001",
-          "title": "Frontend Developer",
-          "bannerImage": "https://example.com/images/frontend.png",
-          "location": "Remote",
-          "salary": "$70,000 - $90,000",
-          "jobType": "Full-time",
-          "description": "Build responsive web applications using React.",
-          "requirements": [
-            "Proficient in HTML, CSS, and JavaScript",
-            "Experience with React",
-            "Familiarity with REST APIs",
-            "Good understanding of responsive design",
-            "Excellent problem-solving skills"
-          ]
-        },
-        {
-          "id": "job-002",
-          "title": "UI/UX Designer",
-          "bannerImage": "https://example.com/images/uiux.png",
-          "location": "San Francisco, CA",
-          "salary": "$65,000 - $85,000",
-          "jobType": "Full-time",
-          "description": "Design user interfaces and experiences for mobile and web.",
-          "requirements": [
-            "Experience with Figma or Sketch",
-            "Strong design portfolio",
-            "Understanding of design principles",
-            "Team collaboration",
-            "Attention to detail"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2",
-      "name": "HealthBridge",
-      "logo": "https://example.com/logos/healthbridge.png",
-      "location": "Boston, MA",
-      "website": "https://healthbridge.io",
-      "industry": "Healthcare Technology",
-      "jobs": [
-        {
-          "id": "job-003",
-          "title": "Backend Engineer",
-          "bannerImage": "https://example.com/images/backend.png",
-          "location": "Remote",
-          "salary": "$80,000 - $100,000",
-          "jobType": "Full-time",
-          "description": "Develop backend APIs using Node.js and MongoDB.",
-          "requirements": [
-            "Experience with Node.js and Express",
-            "Knowledge of MongoDB",
-            "Experience with authentication",
-            "Understanding of RESTful services",
-            "Problem-solving ability"
-          ]
-        },
-        {
-            "id": "job-014",
-            "title": "UI/UX Designer",
-            "bannerImage": "https://example.com/images/uiux.png",
-            "location": "San Francisco, CA",
-            "salary": "$65,000 - $85,000",
-            "jobType": "Full-time",
-            "description": "Design user interfaces and experiences for mobile and web.",
-            "requirements": [
-              "Experience with Figma or Sketch",
-              "Strong design portfolio",
-              "Understanding of design principles",
-              "Team collaboration",
-              "Attention to detail"
-            ]
-          }
-      ]
-    },
-    {
-      "id": "3",
-      "name": "EduCore",
-      "logo": "https://example.com/logos/educore.png",
-      "location": "Austin, TX",
-      "website": "https://educore.com",
-      "industry": "EdTech",
-      "jobs": [
-        {
-          "id": "job-004",
-          "title": "Learning Content Creator",
-          "bannerImage": "https://example.com/images/content.png",
-          "location": "Austin, TX",
-          "salary": "$50,000 - $70,000",
-          "jobType": "Part-time",
-          "description": "Create interactive learning modules for students.",
-          "requirements": [
-            "Experience in instructional design",
-            "Strong writing skills",
-            "Familiarity with LMS systems",
-            "Education background preferred",
-            "Basic video editing skills"
-          ]
-        }
-      ]
-    },
+  {
+    "id": "1",
+    "name": "TechNova",
+    "logo": "https://via.placeholder.com/100?text=TechNova+Logo",
+    "location": "San Francisco, CA",
+    "website": "https://technova.com",
+    "industry": "Software Development",
+    "jobs": [
+      {
+        "id": "job-001",
+        "title": "Frontend Developer",
+        "bannerImage": "https://images.iconscout.com/illustration/frontend-developer-7464456_6109659.png",
+        "location": "Remote",
+        "website": "https://technova.com",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Build responsive web applications using React.",
+        "requirements": [
+          "Proficient in HTML, CSS, and JavaScript",
+          "Experience with React",
+          "Familiarity with REST APIs",
+          "Good understanding of responsive design",
+          "Excellent problem-solving skills"
+        ]
+      },
+      {
+        "id": "job-002",
+        "title": "UI/UX Designer",
+        "bannerImage": "https://images.pexels.com/photos/3184307/illustration-ui-ux-designer.png",
+        "location": "San Francisco, CA",
+        "website": "https://technova.com",
+        "salary": "$65,000 - $85,000",
+        "jobType": "Full-time",
+        "description": "Design user interfaces and experiences for mobile and web.",
+        "requirements": [
+          "Experience with Figma or Sketch",
+          "Strong design portfolio",
+          "Understanding of design principles",
+          "Team collaboration",
+          "Attention to detail"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "HealthBridge",
+    "logo": "https://via.placeholder.com/100?text=HealthBridge+Logo",
+    "location": "Boston, MA",
+    "website": "https://healthbridge.io",
+    "industry": "Healthcare Technology",
+    "jobs": [
+      {
+        "id": "job-003",
+        "title": "Backend Engineer",
+        "bannerImage": "https://images.iconscout.com/illustration/ui-ux-designer-3485025-2912179.png",
+        "location": "Remote",
+        "website": "https://healthbridge.io",
+        "salary": "$80,000 - $100,000",
+        "jobType": "Full-time",
+        "description": "Develop backend APIs using Node.js and MongoDB.",
+        "requirements": [
+          "Experience with Node.js and Express",
+          "Knowledge of MongoDB",
+          "Experience with authentication",
+          "Understanding of RESTful services",
+          "Problem-solving ability"
+        ]
+      },
+      {
+        "id": "job-014",
+        "title": "Data Analyst",
+        "bannerImage": "https://images.iconscout.com/illustration/data-analyst-7364653.png",
+        "location": "Boston, MA",
+        "website": "https://healthbridge.io",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Analyze healthcare data to improve patient outcomes.",
+        "requirements": [
+          "Proficient in SQL and Python",
+          "Experience with data visualization tools (Tableau, Power BI)",
+          "Strong analytical skills",
+          "Understanding of healthcare metrics",
+          "Excellent communication skills"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "EduCore",
+    "logo": "https://via.placeholder.com/100?text=EduCore+Logo",
+    "location": "Austin, TX",
+    "website": "https://educore.com",
+    "industry": "EdTech",
+    "jobs": [
+      {
+        "id": "job-004",
+        "title": "Learning Content Creator",
+        "bannerImage": "https://images.iconscout.com/illustration/frontend-developer-7364653.png",
+        "location": "Austin, TX",
+        "website": "https://educore.com",
+        "salary": "$50,000 - $70,000",
+        "jobType": "Part-time",
+        "description": "Create interactive learning modules for students.",
+        "requirements": [
+          "Experience in instructional design",
+          "Strong writing skills",
+          "Familiarity with LMS systems",
+          "Education background preferred",
+          "Basic video editing skills"
+        ]
+      }
+    ]
+  },
     {
       "id": "4",
       "name": "GreenByte",
-      "logo": "https://example.com/logos/greenbyte.png",
+      "logo": "https://via.placeholder.com/100?text=GreenByte+Logo",
       "location": "Seattle, WA",
       "website": "https://greenbyte.org",
       "industry": "Sustainable Tech",
@@ -120,8 +125,9 @@
         {
           "id": "job-005",
           "title": "Data Scientist",
-          "bannerImage": "https://example.com/images/data-scientist.png",
+          "bannerImage": "https://images.iconscout.com/illustration/data-scientist-7364653.png",
           "location": "Seattle, WA",
+           "logo": "https://example.com/logos/greenbyte.png",
           "salary": "$95,000 - $120,000",
           "jobType": "Full-time",
           "description": "Analyze environmental impact data for product insights.",
@@ -139,7 +145,7 @@
     {
       "id": "5",
       "name": "MarketSphere",
-      "logo": "https://example.com/logos/marketsphere.png",
+      "logo": "https://via.placeholder.com/100?text=MarketSphere+Logo",
       "location": "Chicago, IL",
       "website": "https://marketsphere.io",
       "industry": "Marketing Automation",
@@ -147,8 +153,9 @@
         {
           "id": "job-006",
           "title": "Marketing Manager",
-          "bannerImage": "https://example.com/images/marketing.png",
+          "bannerImage": "https://images.iconscout.com/illustration/marketing-manager-7364653.png",
           "location": "Hybrid (Chicago)",
+          "website": "https://marketsphere.io",
           "salary": "$70,000 - $95,000",
           "jobType": "Full-time",
           "description": "Lead digital campaigns and marketing strategies.",
@@ -163,8 +170,9 @@
         {
             "id": "job-015",
             "title": "UI/UX Designer",
-            "bannerImage": "https://example.com/images/uiux.png",
+            "bannerImage": "https://images.iconscout.com/illustration/ui-ux-designer-3485025-2912179.png",
             "location": "San Francisco, CA",
+            "website": "https://marketsphere.io",
             "salary": "$65,000 - $85,000",
             "jobType": "Full-time",
             "description": "Design user interfaces and experiences for mobile and web.",
@@ -191,6 +199,7 @@
           "title": "React Native Developer",
           "bannerImage": "https://example.com/images/react-native.png",
           "location": "Remote",
+          "website": "https://finova.com",
           "salary": "$90,000 - $110,000",
           "jobType": "Full-time",
           "description": "Build cross-platform mobile banking apps.",
@@ -217,6 +226,7 @@
           "title": "DevOps Engineer",
           "bannerImage": "https://example.com/images/devops.png",
           "location": "Denver, CO",
+           "website": "https://cloudnest.com",
           "salary": "$100,000 - $130,000",
           "jobType": "Full-time",
           "description": "Manage CI/CD pipelines and cloud infrastructure.",
@@ -243,6 +253,7 @@
           "title": "Security Analyst",
           "bannerImage": "https://example.com/images/security.png",
           "location": "Remote",
+           "website": "https://securenet.io",
           "salary": "$80,000 - $105,000",
           "jobType": "Full-time",
           "description": "Monitor systems for security threats and vulnerabilities.",
@@ -269,6 +280,7 @@
           "title": "ML Engineer",
           "bannerImage": "https://example.com/images/ml.png",
           "location": "Detroit, MI",
+           "website": "https://autodrive.ai",
           "salary": "$110,000 - $140,000",
           "jobType": "Full-time",
           "description": "Develop machine learning models for vehicle control.",
@@ -295,6 +307,7 @@
           "title": "Project Manager",
           "bannerImage": "https://example.com/images/project.png",
           "location": "Dallas, TX",
+           "website": "https://buildcraft.io",
           "salary": "$85,000 - $105,000",
           "jobType": "Full-time",
           "description": "Lead construction software implementation projects.",
@@ -321,6 +334,7 @@
           "title": "Full Stack Developer",
           "bannerImage": "https://example.com/images/fullstack.png",
           "location": "Remote",
+          "website": "https://shopster.com",
           "salary": "$95,000 - $125,000",
           "jobType": "Full-time",
           "description": "Build scalable e-commerce platform with MERN stack.",
@@ -347,6 +361,7 @@
           "title": "Sustainability Consultant",
           "bannerImage": "https://example.com/images/sustainability.png",
           "location": "Hybrid (Portland)",
+          "website": "https://ecowise.org",
           "salary": "$60,000 - $80,000",
           "jobType": "Part-time",
           "description": "Advise clients on eco-friendly practices and policies.",

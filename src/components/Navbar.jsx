@@ -15,7 +15,7 @@ const Navbar = () => {
         alert("You Logged Out successfully");
       })
       .catch((error) => {
-        console.log(error);
+        // console.log(error);
       });
   };
 

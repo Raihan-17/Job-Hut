@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyADs2dz1-Hh-xGiQ-fmKQbZZ3iEyBKNbK4",
-  authDomain: "a09-jobhut.firebaseapp.com",
-  projectId: "a09-jobhut",
-  storageBucket: "a09-jobhut.firebasestorage.app",
-  messagingSenderId: "539409880595",
-  appId: "1:539409880595:web:4e29ad49a9fa9ef66491e6"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase
