@@ -1,4 +1,4 @@
-// components/BuildCV.jsx
+
 import React, { useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useReactToPrint } from 'react-to-print';
@@ -34,7 +34,7 @@ const BuildCV = () => {
       <h1 className="text-4xl font-bold text-center text-cyan-800 mb-6">Build Your CV</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-        {/* CV Form */}
+        
         <form className="space-y-4">
           <input
             type="text"

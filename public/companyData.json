@@ -10,7 +10,7 @@
       {
         "id": "job-001",
         "title": "Frontend Developer",
-        "bannerImage": "https://images.iconscout.com/illustration/frontend-developer-7464456_6109659.png",
+        "bannerImage": "https://api.free-work.com/media/cache/resolve/blog_post_image_large/IT%20Skills.png",
         "location": "Remote",
         "website": "https://technova.com",
         "salary": "$70,000 - $90,000",
@@ -27,7 +27,7 @@
       {
         "id": "job-002",
         "title": "UI/UX Designer",
-        "bannerImage": "https://images.pexels.com/photos/3184307/illustration-ui-ux-designer.png",
+        "bannerImage": "https://www.guvi.in/blog/wp-content/uploads/2024/01/what_is_ui_ux.webp",
         "location": "San Francisco, CA",
         "website": "https://technova.com",
         "salary": "$65,000 - $85,000",
@@ -54,7 +54,7 @@
       {
         "id": "job-003",
         "title": "Backend Engineer",
-        "bannerImage": "https://images.iconscout.com/illustration/ui-ux-designer-3485025-2912179.png",
+        "bannerImage": "https://media.licdn.com/dms/image/v2/D5612AQG04mHWVlAwtw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1680570779931?e=2147483647&v=beta&t=9CZ3KvJoQyVvdSx1t4gg1F0_mLtefrT49WI1uMSAmAY",
         "location": "Remote",
         "website": "https://healthbridge.io",
         "salary": "$80,000 - $100,000",
@@ -71,7 +71,7 @@
       {
         "id": "job-014",
         "title": "Data Analyst",
-        "bannerImage": "https://images.iconscout.com/illustration/data-analyst-7364653.png",
+        "bannerImage": "https://www.theforage.com/blog/wp-content/uploads/2023/02/data-analyst.jpg",
         "location": "Boston, MA",
         "website": "https://healthbridge.io",
         "salary": "$70,000 - $90,000",
@@ -98,7 +98,7 @@
       {
         "id": "job-004",
         "title": "Learning Content Creator",
-        "bannerImage": "https://images.iconscout.com/illustration/frontend-developer-7364653.png",
+        "bannerImage": "https://api.free-work.com/media/cache/resolve/blog_post_image_large/IT%20Skills.png",
         "location": "Austin, TX",
         "website": "https://educore.com",
         "salary": "$50,000 - $70,000",
@@ -125,7 +125,7 @@
         {
           "id": "job-005",
           "title": "Data Scientist",
-          "bannerImage": "https://images.iconscout.com/illustration/data-scientist-7364653.png",
+          "bannerImage": "https://www.theforage.com/blog/wp-content/uploads/2023/02/data-analyst.jpg",
           "location": "Seattle, WA",
            "logo": "https://example.com/logos/greenbyte.png",
           "salary": "$95,000 - $120,000",
@@ -153,7 +153,7 @@
         {
           "id": "job-006",
           "title": "Marketing Manager",
-          "bannerImage": "https://images.iconscout.com/illustration/marketing-manager-7364653.png",
+          "bannerImage": "https://www.flexjobs.com/blog/wp-content/uploads/2019/11/24171819/marketing-jobs.png",
           "location": "Hybrid (Chicago)",
           "website": "https://marketsphere.io",
           "salary": "$70,000 - $95,000",
@@ -170,7 +170,7 @@
         {
             "id": "job-015",
             "title": "UI/UX Designer",
-            "bannerImage": "https://images.iconscout.com/illustration/ui-ux-designer-3485025-2912179.png",
+            "bannerImage": "https://www.guvi.in/blog/wp-content/uploads/2024/01/what_is_ui_ux.webp",
             "location": "San Francisco, CA",
             "website": "https://marketsphere.io",
             "salary": "$65,000 - $85,000",
@@ -197,7 +197,7 @@
         {
           "id": "job-007",
           "title": "React Native Developer",
-          "bannerImage": "https://example.com/images/react-native.png",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MASYYfg-EoNzNfypLPKoWAkURosempTPXQ&s",
           "location": "Remote",
           "website": "https://finova.com",
           "salary": "$90,000 - $110,000",
@@ -224,7 +224,7 @@
         {
           "id": "job-008",
           "title": "DevOps Engineer",
-          "bannerImage": "https://example.com/images/devops.png",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MASYYfg-EoNzNfypLPKoWAkURosempTPXQ&s",
           "location": "Denver, CO",
            "website": "https://cloudnest.com",
           "salary": "$100,000 - $130,000",
@@ -251,7 +251,7 @@
         {
           "id": "job-009",
           "title": "Security Analyst",
-          "bannerImage": "https://example.com/images/security.png",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MASYYfg-EoNzNfypLPKoWAkURosempTPXQ&s",
           "location": "Remote",
            "website": "https://securenet.io",
           "salary": "$80,000 - $105,000",
@@ -278,7 +278,7 @@
         {
           "id": "job-010",
           "title": "ML Engineer",
-          "bannerImage": "https://example.com/images/ml.png",
+          "bannerImage": "https://media.geeksforgeeks.org/wp-content/uploads/20241022172729220694/Machine-Learning-Jobs-.webp",
           "location": "Detroit, MI",
            "website": "https://autodrive.ai",
           "salary": "$110,000 - $140,000",
@@ -305,7 +305,7 @@
         {
           "id": "job-011",
           "title": "Project Manager",
-          "bannerImage": "https://example.com/images/project.png",
+          "bannerImage": "https://api.free-work.com/media/cache/resolve/blog_post_image_large/IT%20Skills.png",
           "location": "Dallas, TX",
            "website": "https://buildcraft.io",
           "salary": "$85,000 - $105,000",
@@ -332,7 +332,7 @@
         {
           "id": "job-012",
           "title": "Full Stack Developer",
-          "bannerImage": "https://example.com/images/fullstack.png",
+          "bannerImage": "https://api.free-work.com/media/cache/resolve/blog_post_image_large/IT%20Skills.png",
           "location": "Remote",
           "website": "https://shopster.com",
           "salary": "$95,000 - $125,000",
@@ -359,7 +359,7 @@
         {
           "id": "job-013",
           "title": "Sustainability Consultant",
-          "bannerImage": "https://example.com/images/sustainability.png",
+          "bannerImage": "https://api.free-work.com/media/cache/resolve/blog_post_image_large/IT%20Skills.png",
           "location": "Hybrid (Portland)",
           "website": "https://ecowise.org",
           "salary": "$60,000 - $80,000",

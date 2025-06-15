@@ -9,13 +9,12 @@ const Navbar = () => {
   const {user , logOut}= use(AuthContext);
 
     const handleLogOut = () => {
-    //  console.log("user trying to LogOut");
+   
     logOut()
       .then(() => {
         alert("You Logged Out successfully");
       })
       .catch((error) => {
-        // console.log(error);
       });
   };
 
@@ -29,6 +28,7 @@ const Navbar = () => {
             <div className=''>
     
                 <div className="navbar w-11/12 mx-auto  my-3 flex justify-between">
+
       <div className="navbar-start flex gap-2">
        <div > <img className='w-10 rounded-xl' src={logo} alt="" /> </div>
        <div className='text-xl font-extrabold hidden lg:block'>
@@ -66,21 +66,6 @@ const Navbar = () => {
     </div>
   )}
 </Link>
-
-
-{/* <Link to="/auth/profile" className="btn  ">
-            <img
-          className="w-12 rounded-full"
-          src={`${user ?  user.photoURL : (
-             <p >
-    User Info
-  </p>
-          )}`}
-          alt=""
-        /> 
-        
-          </Link> */}
-
 
          {user ? (
           <button onClick={handleLogOut} className="btn bg-cyan-700 text-white">

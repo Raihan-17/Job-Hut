@@ -7,9 +7,9 @@ import { Helmet } from 'react-helmet-async';
 const HomeLayout = () => {
     return (
         <div>
-            <Helmet>
-                <title>JobHut / Home</title>
-            </Helmet>
+          <Helmet>
+            <title>JobHut / Home</title>
+          </Helmet>
             <Header></Header>
             <Outlet></Outlet>
             <Footer></Footer>
